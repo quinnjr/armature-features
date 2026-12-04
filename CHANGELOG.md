@@ -11,7 +11,12 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ### Changed
 
+- `hex`, `rand` and `thiserror` are now optional, enabled only by the `launchdarkly` feature that uses them.
 - Raised the MSRV to Rust 1.100 (`rust-version = "1.100"`); the CI MSRV job now checks on 1.100.0.
+
+### Removed
+
+- Dropped unused dependencies: `armature-core`, `async-trait`, `chrono`.
 
 ## [0.6.0] - 2026-10-29
 
