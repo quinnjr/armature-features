@@ -9,6 +9,8 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-04
+
 ### Changed
 
 - `hex`, `rand` and `thiserror` are now optional, enabled only by the `launchdarkly` feature that uses them.
